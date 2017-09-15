@@ -11,9 +11,9 @@ Front End Development is a trending aspect of IT industry these days.With the ev
 This website is built for the project of learning about llamas.I have created this website using bootstrap frame work,html5, and jquery. Bootstrap has helped me to create responsive pages for all devices.It makes it easy to use CSS in a sophisticated way.JQuery has made it easy to add the animation to the page.It makes the manipulation of HTML elements easy.The images on this site are downloaded from websites under the license of creative commons and some of them are created by me using power point and paint. 
 
 # Highlights of my Website:
-   1.Smooth animation for page navigation
-   2.Image Slider(Carousel)
-   3.Favicon
-   4.Google API for maps
-   5.Bootstrap CSS
+   1. Smooth animation for page navigation
+   2. Image Slider(Carousel)
+   3. Favicon
+   4. Google API for maps
+   5. Bootstrap CSS
 
