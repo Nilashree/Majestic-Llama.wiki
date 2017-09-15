@@ -15,5 +15,6 @@ This website is built for the project of learning about llamas.I have created th
    2. Image Slider(Carousel)
    3. Favicon
    4. Google API for maps
-   5. Bootstrap CSS
+   5. Bootstrap Framework
+
 
